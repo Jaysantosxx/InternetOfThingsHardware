@@ -153,3 +153,9 @@ ArduinoWeather/
 ├── .env.example           # Modelo de configuração local
 └── server.js              # Inicialização dos serviços
 ```
+<div align="center">
+
+Desenvolvido com foco em Hardware e Engenharia de Internet das Coisas por **Jayana Keyla dos Santos**   
+[GitHub](https://github.com/Jaysantosxx)
+
+</div>
