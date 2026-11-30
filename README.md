@@ -43,21 +43,21 @@ O ArduinoWeather coleta dados de um sensor **DHT22** conectado a um **ESP32** e 
 
 <div align="center">
 
-** Hardware & Firmware**  
+Hardware & Firmware  
 ![ESP32](https://img.shields.io/badge/ESP32-Microcontroller-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-Firmware-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-Framework-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![DHT22](https://img.shields.io/badge/DHT22-Sensor_Temp%2FUmidade-blueviolet?style=for-the-badge)
 
-** Conectividade & Mensageria**  
+Conectividade & Mensageria
 ![MQTT](https://img.shields.io/badge/MQTT-Protocolo_Pub%2FSub-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 
-** Backend, Dados & Alertas**  
+Backend, Dados & Alertas
 ![Node.js](https://img.shields.io/badge/Node.js-Backend_%2F_HTTP-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![InfluxDB](https://img.shields.io/badge/InfluxDB-Time_Series_DB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
 ![Nodemailer](https://img.shields.io/badge/Nodemailer-Notificações_Email-0288D1?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-** Qualidade & Simulação**  
+Qualidade & Simulação 
 ![node:test](https://img.shields.io/badge/node:test-Testes_Nativos-59666C?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Wokwi](https://img.shields.io/badge/Wokwi-Simulador_IoT-orange?style=for-the-badge)
 
@@ -68,7 +68,9 @@ O ArduinoWeather coleta dados de um sensor **DHT22** conectado a um **ESP32** e 
 ### Pré-requisitos
 
 :black_nib: Node.js 18 ou superior
+
 :black_nib: InfluxDB acessível pelo backend
+
 :black_nib: Broker MQTT acessível e credenciais válidas
 
 ### Configuração
