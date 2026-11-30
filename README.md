@@ -50,14 +50,17 @@ Hardware & Firmware
 ![DHT22](https://img.shields.io/badge/DHT22-Sensor_Temp%2FUmidade-blueviolet?style=for-the-badge)
 
 Conectividade & Mensageria
+
 ![MQTT](https://img.shields.io/badge/MQTT-Protocolo_Pub%2FSub-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 
 Backend, Dados & Alertas
+
 ![Node.js](https://img.shields.io/badge/Node.js-Backend_%2F_HTTP-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![InfluxDB](https://img.shields.io/badge/InfluxDB-Time_Series_DB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
 ![Nodemailer](https://img.shields.io/badge/Nodemailer-Notificações_Email-0288D1?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-Qualidade & Simulação 
+Qualidade & Simulação
+
 ![node:test](https://img.shields.io/badge/node:test-Testes_Nativos-59666C?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Wokwi](https://img.shields.io/badge/Wokwi-Simulador_IoT-orange?style=for-the-badge)
 
